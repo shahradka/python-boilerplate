@@ -1,0 +1,5 @@
+data_ingestion:
+  bucket_name: "Test bucket"
+  object_name: "Test Object"
+  storage_path: "Test storage Path"
+  train_ratio: 0.0
